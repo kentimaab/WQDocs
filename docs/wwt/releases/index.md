@@ -21,7 +21,7 @@ heading. For the full framework changelog see the
 
 ## WideQuick WWT 2027.1.0 { #wwt-2027-1-0 }
 
-__Released 2026-12-05__
+__Released 2026-12-10__
 
 **Modular Framework Version**: [WideQuick MOD 2027.1.0](../../mod/releases/index.md#mod-2027-1-0)
 

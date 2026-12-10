@@ -20,7 +20,7 @@ rubrik. För det fullständiga ramverkets ändringslogg, se
 
 ## WideQuick WWT 2027.1.0 { #wwt-2027-1-0 }
 
-__Utgiven 2026-12-05__
+__Utgiven 2026-12-10__
 
 **Modular Framework-version**: [WideQuick MOD 2027.1.0](../../mod/releases/index.md#mod-2027-1-0)
 
